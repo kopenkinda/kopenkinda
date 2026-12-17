@@ -1,6 +1,9 @@
 # GitHub source                         skill name
 kopenkinda/skills                      app-interface
+kopenkinda/skills                      arena
 kopenkinda/skills                      babysit-pr
+kopenkinda/skills                      blast-radius
+kopenkinda/skills                      correct
 kopenkinda/skills                      council
 kopenkinda/skills                      file-pr
 kopenkinda/skills                      full-send
@@ -16,4 +19,5 @@ kopenkinda/skills                      shadcn
 kopenkinda/skills                      sol-loop
 kopenkinda/skills                      takeover
 kopenkinda/skills                      unslop
+kopenkinda/skills                      why
 kopenkinda/skills                      wizard
